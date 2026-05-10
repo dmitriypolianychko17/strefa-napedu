@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/strefa-napedu/static/css/main.bce32b6d.css",
+    "main.js": "/strefa-napedu/static/js/main.ae3a8d14.js",
+    "index.html": "/strefa-napedu/index.html",
+    "main.bce32b6d.css.map": "/strefa-napedu/static/css/main.bce32b6d.css.map",
+    "main.ae3a8d14.js.map": "/strefa-napedu/static/js/main.ae3a8d14.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bce32b6d.css",
+    "static/js/main.ae3a8d14.js"
+  ]
+}

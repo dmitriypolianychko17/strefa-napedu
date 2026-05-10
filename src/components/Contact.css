@@ -1,0 +1,38 @@
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.info-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    align-items: flex-start;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    color: #dc2626;
+    min-width: 40px;
+}
+
+.info-item h4 {
+    margin-bottom: 5px;
+    color: white;
+}
+
+.info-item p, .info-item a {
+    color: #aaaaaa;
+    text-decoration: none;
+}
+
+.info-item a:hover {
+    color: #dc2626;
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

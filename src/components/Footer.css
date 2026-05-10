@@ -1,0 +1,36 @@
+.footer {
+    background: #0a0a0a;
+    color: #aaaaaa;
+    padding: 50px 0 20px;
+    border-top: 1px solid #dc2626;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.footer-section p {
+    color: #aaaaaa;
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    color: #dc2626;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    color: #666;
+}
